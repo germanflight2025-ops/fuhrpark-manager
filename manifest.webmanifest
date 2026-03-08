@@ -1,0 +1,9 @@
+{
+  "name": "Fuhrpark Manager v5",
+  "short_name": "Fuhrpark",
+  "start_url": "/login.html",
+  "display": "standalone",
+  "background_color": "#36414f",
+  "theme_color": "#2f3946",
+  "icons": []
+}
